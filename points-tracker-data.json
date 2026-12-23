@@ -1,14 +1,14 @@
 {
   "about": [
     "Points Tracker transfer data. This file is the single source of truth for transfer partners, ratios, scheduled changes and point valuations.",
-    "The app bundles this file and also downloads https://aricthomas73.github.io/points-tracker-data.json. A download is used only if its revision is higher than the bundled one and it passes validation.",
-    "To update rates without an App Store release: edit this file, raise revision (yyyymmddNN), then upload it to the aricthomas73.github.io repo as points-tracker-data.json.",
+    "The app bundles this file and also downloads https://aricthomasapps.pages.dev/points-tracker-data.json. A download is used only if its revision is higher than the bundled one and it passes validation.",
+    "To update rates without an App Store release: edit this file, raise revision (yyyymmddNN), then upload it to the aricthomasapps Cloudflare Pages project as points-tracker-data.json.",
     "ratio = partner points received per 1 card point. display is the text shown, e.g. 4:3 means 4 card points give 3 partner points (ratio 0.75).",
     "scheduledChanges: action update (new ratio), add (new partner), remove (partner leaves). effective is the local day it takes effect. Before that day the app shows a note and reminds users who hold the source points.",
     "Program names must match the names in RewardAccount.swift exactly. Run Cmd+U after editing."
   ],
   "schema": 1,
-  "revision": 2026120501,
+  "revision": 2026122201,
   "verifiedAsOf": "December 2026",
   "valuationsAsOf": "December 2026",
   "hotelDestinations": [
@@ -483,7 +483,8 @@
         "JetBlue TrueBlue added Oct 20, 2026 at 1:1 (Bilt/JetBlue press release; Frequent Miler, Upgraded Points). Bilt comments re-verified Oct 21, 2026.",
         "Amtrak Guest Rewards added Sept 23, 2026 at 2:1.",
         "Hyatt drops to 4:3 on Jan 1, 2027 (see scheduledChanges; confirmed by TPG Oct 1, 2026).",
-        "Singapore KrisFlyer removed (2026); Wyndham added Mar 25, 2026; I Prefer added June 22, 2026 at 1:2."
+        "Singapore KrisFlyer removed (2026); Wyndham added Mar 25, 2026; I Prefer added June 22, 2026 at 1:2.",
+        "Lufthansa Miles & More added Dec 10, 2026 at 1:1 (Bilt press release; The Points Guy, One Mile at a Time, Frequent Miler). Tracking a balance needs v1.4."
       ],
       "routes": [
         {
@@ -577,6 +578,11 @@
           "display": "1:1"
         },
         {
+          "to": "Lufthansa (Miles & More)",
+          "ratio": 1.0,
+          "display": "1:1"
+        },
+        {
           "to": "TAP Air Portugal (Miles&Go)",
           "ratio": 1.0,
           "display": "1:1"
@@ -589,7 +595,8 @@
         {
           "to": "Marriott Bonvoy",
           "ratio": 1.0,
-          "display": "1:1"
+          "display": "1:1",
+          "note": "Adds 5,000 bonus points per 20,000 transferred"
         },
         {
           "to": "Hilton Honors",
@@ -720,9 +727,10 @@
         "JetBlue REMOVED (no longer on Marriott's points to miles page).",
         "Standard 3:1 with 5,000 bonus miles per 60,000 points, except Delta, American and Avianca (no bonus).",
         "United gets 10,000 bonus miles per 60,000, shown at its effective 2:1.",
-        "Copa ConnectMiles added to the app Oct 26, 2026 at 3:1 with the standard 5,000 bonus per 60,000 (Upgraded Points Oct 25, 2026; One Mile at a Time)."
+        "Copa ConnectMiles added to the app Oct 26, 2026 at 3:1 with the standard 5,000 bonus per 60,000 (Upgraded Points Oct 25, 2026; One Mile at a Time).",
+        "Dec 22, 2026: added 13 airlines the app already tracks that were missing (AwardWallet, Milesopedia, Goliath and Travel Summary agree). Lufthansa not added: only Thrifty Traveler lists it. Partners the app does not track (Aegean, Air China, Frontier, LATAM and others) are left out."
       ],
-      "note": "Most airlines add 5,000 bonus miles for every 60,000 points transferred (not Delta or American). United adds 10,000, shown here as its effective 2:1.",
+      "note": "Most airlines add 5,000 bonus miles for every 60,000 points transferred (not Delta, American or Avianca). United adds 10,000, shown here as its effective 2:1.",
       "routes": [
         {
           "to": "United (MileagePlus)",
@@ -789,6 +797,71 @@
           "to": "Copa Airlines (ConnectMiles)",
           "ratio": 0.3333333333333333,
           "display": "3:1"
+        },
+        {
+          "to": "Aer Lingus (Avios)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Iberia (Avios)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Qatar Airways (Privilege Club)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Emirates (Skywards)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Etihad (Etihad Guest)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Turkish Airlines (Miles&Smiles)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Avianca (LifeMiles)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "JAL (Mileage Bank)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Qantas (Frequent Flyer)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Aeromexico Rewards",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "TAP Air Portugal (Miles&Go)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Thai Airways (Royal Orchid Plus)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
+        },
+        {
+          "to": "Ethiopian (ShebaMiles)",
+          "ratio": 0.3333333333333333,
+          "display": "3:1"
         }
       ]
     },
@@ -796,7 +869,8 @@
       "name": "World of Hyatt",
       "comments": [
         "World of Hyatt → airlines (re-verified Oct 19, 2026). Standard 5:2 with a few exceptions.",
-        "Air Canada Aeroplan added Oct 19, 2026 at 2:1 (live since July 15, 2026 per Hyatt newsroom and terms; min 5,000, then 1,000 increments)."
+        "Air Canada Aeroplan added Oct 19, 2026 at 2:1 (live since July 15, 2026 per Hyatt newsroom and terms; min 5,000, then 1,000 increments).",
+        "Dec 22, 2026: added 11 airlines the app already tracks that were missing (Upgraded Points table, Nov 2026). Lufthansa not added: point.me lists it, Upgraded Points does not. Singapore uses Upgraded Points' 5:2 (point.me shows 5:2.4)."
       ],
       "routes": [
         {
@@ -817,7 +891,7 @@
         {
           "to": "Southwest (Rapid Rewards)",
           "ratio": 0.48,
-          "display": "5000:2400"
+          "display": "5:2.4"
         },
         {
           "to": "Virgin Atlantic (Flying Club)",
@@ -827,15 +901,71 @@
         {
           "to": "Qantas (Frequent Flyer)",
           "ratio": 0.48,
-          "display": "5000:2400"
+          "display": "5:2.4"
         },
         {
           "to": "Air Canada (Aeroplan)",
           "ratio": 0.5,
           "display": "2:1",
           "note": "Minimum 5,000 points"
+        },
+        {
+          "to": "Aeromexico Rewards",
+          "ratio": 0.8,
+          "display": "5:4"
+        },
+        {
+          "to": "Air France / KLM (Flying Blue)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "ANA (Mileage Club)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "British Airways (Avios)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "Cathay Pacific (Asia Miles)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "Emirates (Skywards)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "Etihad (Etihad Guest)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "JAL (Mileage Bank)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "Qatar Airways (Privilege Club)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "Singapore Airlines (KrisFlyer)",
+          "ratio": 0.4,
+          "display": "2.5:1"
+        },
+        {
+          "to": "Thai Airways (Royal Orchid Plus)",
+          "ratio": 0.4,
+          "display": "2.5:1"
         }
-      ]
+      ],
+      "note": "Most airlines add 5,000 bonus miles when you transfer 50,000 points. Transfers can take 6 to 8 weeks."
     }
   ],
   "scheduledChanges": [
@@ -897,6 +1027,7 @@
     "Accor Live Limitless": 2.2,
     "Best Western Rewards": 0.6,
     "Preferred Hotels (I Prefer)": 0.5,
-    "Leaders Club (LHW)": 8.0
+    "Leaders Club (LHW)": 8.0,
+    "Lufthansa (Miles & More)": 1.3
   }
 }
