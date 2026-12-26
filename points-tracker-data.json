@@ -8,7 +8,7 @@
     "Program names must match the names in RewardAccount.swift exactly. Run Cmd+U after editing."
   ],
   "schema": 1,
-  "revision": 2026122201,
+  "revision": 2026122601,
   "verifiedAsOf": "December 2026",
   "valuationsAsOf": "December 2026",
   "hotelDestinations": [
@@ -689,7 +689,8 @@
       "comments": [
         "U.S. Bank Altitude (NEW Oct 2026). Transfers launched Aug 2026; LifeMiles added Aug 29, 2026.",
         "Only Altitude Reserve and legacy FlexPerks Reserve / Travel Rewards cards can transfer.",
-        "Flying Blue paused Aug 12 to Aug 17, 2026; Qantas paused and reported back Aug 27, 2026. Recheck before relying on Qantas."
+        "Flying Blue paused Aug 12 to Aug 17, 2026; Qantas paused and reported back Aug 27, 2026. Recheck before relying on Qantas.",
+        "JetBlue TrueBlue added Dec 22, 2026 at 1,000:833 (shown as 6:5). Upgraded Points, Frequent Miler. Re-verified Dec 26, 2026."
       ],
       "note": "Only Altitude Reserve and legacy FlexPerks Reserve cards can transfer points.",
       "routes": [
@@ -717,6 +718,12 @@
           "to": "Accor Live Limitless",
           "ratio": 0.5,
           "display": "2:1"
+        },
+        {
+          "to": "JetBlue (TrueBlue)",
+          "ratio": 0.833,
+          "display": "6:5",
+          "note": "1,000 points give 833 TrueBlue points"
         }
       ]
     },
