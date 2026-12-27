@@ -83,7 +83,7 @@
     <p>Our apps do not collect, transmit, or store any personally identifiable information on external servers, with one exception: if you are signed in to Game Center and agree, Elderstar shows your Game Center nickname and Daily Mask score on Apple's leaderboard, as described below. Otherwise, we do not collect:</p>
     <ul>
       <li>Your name, email address, or contact information</li>
-      <li>Location data or GPS coordinates (GPX Trail Maps sends a hike's starting point to Open-Meteo and Apple to look up weather and country, as described below)</li>
+      <li>Location data or GPS coordinates (GPX Trail Maps sends a hike's starting point to look up its weather and country, as described below)</li>
       <li>Financial account information</li>
       <li>Device identifiers or advertising IDs</li>
       <li>Usage analytics or behavioral data</li>
@@ -98,7 +98,7 @@
       <li><strong>Camino Journal:</strong> Your journal, photos and progress are stored on your device and, when iCloud is turned on, in your own private iCloud account. We cannot see them. See the Camino Journal section below for the weather lookup.</li>
       <li><strong>Dancing Stickman:</strong> The outfit, dance mix, and sound setting are stored locally on your device. The app does not use the camera, microphone, or internet. Recorded clips show only the animated stickman and leave the app only if you choose to save or share them.</li>
       <li><strong>Elderstar:</strong> Your progress, elder stones, tries and settings are stored on your device. Your stones, the levels you have won and your Daily Mask scores are also saved in your own private iCloud account when iCloud is turned on. We cannot see that copy. If you are signed in to Game Center and agree, your Daily Mask score is sent to Apple's leaderboard. See the Elderstar section below.</li>
-      <li><strong>GPX Trail Maps:</strong> Recorded hikes, imported GPX, KML and KMZ files, trail data, and photos are stored locally on your device. See the GPX Trail Maps section below for the weather and country lookups.</li>
+      <li><strong>GPX Trail Maps:</strong> Recorded hikes, imported GPX, KML and KMZ files, trail data, photos, and notes are stored locally on your device. See the GPX Trail Maps section below for the weather and country lookups and the poster map pictures.</li>
       <li><strong>Object Obituary:</strong> Photos, memories, obituaries and settings are stored on your device. Writing, photo recognition and dictation all happen on your device. We never receive any of it. Clippings and books leave the app only when you choose to save or share them.</li>
       <li><strong>Retire Countdown:</strong> Retirement dates, service details, salary information, and pension estimates are stored locally on your device using Apple's SwiftData framework.</li>
       <li><strong>Reward Points Tracker:</strong> Point balances and program data you enter are stored locally on your device. The app downloads a public file of current transfer rates and point values from our website. Nothing you enter is sent.</li>
@@ -129,13 +129,14 @@
   </div>
 
   <div class="policy-section">
-    <h2>GPX Trail Maps: Weather, Location and Maps</h2>
+    <h2>GPX Trail Maps: Weather, Location, Maps and Posters</h2>
     <ul>
-      <li><strong>Weather:</strong> When you record, import or open a hike that has no weather yet, the app sends the hike's starting coordinates and date to Open-Meteo, a weather service. From version 1.3 the starting point is rounded to about one kilometer first. Earlier versions send it exactly. Hikes with no known date are not looked up. The app does not send your name, your photos or the rest of your track. Like any web service, Open-Meteo also receives your IP address. Open-Meteo says its server logs may contain coordinates and are deleted after 90 days.</li>
+      <li><strong>Weather:</strong> When you record, import or open a hike that has no weather yet, the app looks up the weather for that place and day. It sends the hike's date and its starting point, rounded to about one kilometer. Hikes with no known date are not looked up. The app does not send your name, your photos or the rest of your track. From version 1.4 the lookup goes to our own server, which is hosted by Cloudflare and gets the weather from Visual Crossing. Our server does not keep the place or the date of your hike. It only counts how many lookups were made that day. Like any web service, Cloudflare receives your IP address. Visual Crossing does not. Up to version 1.3 the lookup goes to Open-Meteo, a weather service, which also receives your IP address. Open-Meteo says its server logs may contain coordinates and are deleted after 90 days. Versions before 1.3 send the exact starting point.</li>
+      <li><strong>Posters and Trail Book:</strong> From version 1.4, to show the land around a trail, the app downloads map pictures of that area from Amazon Web Services (Terrain Tiles), the United States Geological Survey, EOX IT Services and Google Cloud (European Commission water maps). These services receive your IP address and which area of the map is asked for, not your track, your name, your photos or your notes. Posters and books are made on your device. The Rings poster style downloads nothing.</li>
       <li><strong>Countries:</strong> When you open the app or add a hike (in version 1.2 and earlier, when you open Settings), the app sends the starting coordinates of hikes that have no country yet to Apple, which returns the country name.</li>
       <li><strong>Maps:</strong> Maps are provided by Apple, which receives the map area being shown.</li>
       <li><strong>Location:</strong> Your location is used to record your route and show where you are on the map. If you lock your phone or switch apps while recording, it keeps recording in the background until you stop.</li>
-      <li><strong>iCloud:</strong> The app does not sync your hikes to iCloud. They may be included in your own iPhone backup if you have that turned on. From version 1.3 you can also save a backup file of all your hikes, tracks and photos. It goes only where you choose to send it.</li>
+      <li><strong>iCloud:</strong> The app does not sync your hikes to iCloud. They may be included in your own iPhone backup if you have that turned on. From version 1.3 you can also save a backup file of all your hikes, tracks, photos and notes. It goes only where you choose to send it.</li>
     </ul>
   </div>
 
@@ -151,12 +152,12 @@
 
   <div class="policy-section">
     <h2>In App Purchases</h2>
-    <p>Some apps offer a one time purchase, such as a Pro upgrade, the Camino Book in Camino Journal, the Keepsake Book in Object Obituary or Endless Tries in Elderstar. Elderstar also sells elder stones, which are used up as you play. All of these are sold through Apple's In App Purchase system. Payment processing is handled entirely by Apple. We do not receive or store any payment or financial information.</p>
+    <p>Some apps offer a one time purchase, such as a Pro upgrade, the Camino Book in Camino Journal, the Keepsake Book in Object Obituary, Posters and Trail Book in GPX Trail Maps or Endless Tries in Elderstar. Elderstar also sells elder stones, which are used up as you play. All of these are sold through Apple's In App Purchase system. Payment processing is handled entirely by Apple. We do not receive or store any payment or financial information.</p>
   </div>
 
   <div class="policy-section">
     <h2>Third Party Services</h2>
-    <p>Our apps do not integrate third party analytics, advertising networks, or tracking SDKs. We do not sell or share your personal data for advertising or marketing. Camino Journal's weather lookup sends only a town's coordinates and a date. GPX Trail Maps uses Open-Meteo for weather and Apple for maps and country names. Elderstar uses Apple's Game Center for its Daily Mask leaderboard. All of these are described above.</p>
+    <p>Our apps do not integrate third party analytics, advertising networks, or tracking SDKs. We do not sell or share your personal data for advertising or marketing. Camino Journal's weather lookup sends only a town's coordinates and a date. GPX Trail Maps looks up weather through our server and Visual Crossing (up to version 1.3, Open-Meteo), uses Apple for maps and country names, and downloads map pictures for posters. Elderstar uses Apple's Game Center for its Daily Mask leaderboard. All of these are described above.</p>
   </div>
 
   <div class="policy-section">
